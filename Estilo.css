@@ -1,0 +1,57 @@
+/* Comentários */
+/* Tamanho da fonte do texto */
+body{font-size: 100%;}
+/* Estilo do que está no h1: Alinhamento central, cor de fundo preta e cor do texto em branco */
+h1{
+font-size: 3.5em;
+text-align:center;
+background-color: black;
+color: white;
+}
+/* Estilo do que está no h2: Tamanho da fonte e alinhamento central */
+h2{
+font-size: 2.5em;
+text-align:center;
+}
+/* Estilo do parágrafo: Tamanho da fonte e cor */
+p{
+font-size: 1.5em;
+color: white;
+}
+/* Divisão em classe */
+/* Características das colunas */
+.container {
+width: 100%;
+display: flex;
+flex-direction: row;
+gap: 20px;
+padding: 10px;
+}
+
+.filmes-series {
+flex-grow: 1;
+background: cornflowerblue;
+font-size: 1.5em;
+text-align: center;
+}
+
+.musica-podcast {
+flex-grow: 3;
+background: cornflowerblue;
+font-size: 1.5em;
+text-align:center;
+}
+
+.games-tecnologia {
+flex-grow: 1;
+background: cornflowerblue;
+font-size: 1.5em;
+text-align: center;
+}
+
+/* Para adaptação no celular */
+@media (max-width: 768px){
+    .container{
+        flex-direction: column;
+    }
+}
